@@ -22,6 +22,9 @@ https://barionleg.github.io/waaw/midi.html
 проигрыватель MIDI-файлов GM, использующий звуковые шрифты.
 https://barionleg.github.io/waaw/midiplayer.html
 
+![image](https://github.com/aibolem/csound/assets/102619282/e5598fae-7623-4dfe-b37f-4bbef22436e4)
+
+
 проигрыватель CSD в реальном времени.
 https://barionleg.github.io/waaw/csdplayer.html
 
