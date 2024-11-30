@@ -26,4 +26,5 @@ WebAudio Csound Examples
 
 Reference documentation can be found [here](https://barionleg.github.io/waaw/docs/index.html).
 
-
+[![image](https://github.com/user-attachments/assets/2d5f7320-cace-4fd1-a44d-03bd0ceaded5)
+](https://barionleg.github.io/waaw/index.html)
