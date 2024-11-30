@@ -1,4 +1,6 @@
-Welcome to the music21 wiki!
+[Welcome to the music21 wiki!
+](https://github.com/aibolem/music21/wiki)
+
 
 https://web.mit.edu/music21/
 
