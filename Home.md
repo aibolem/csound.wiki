@@ -1,4 +1,22 @@
-Welcome to the csound wiki!
+[Welcome to the csound wiki!
+](https://github.com/aibolem/csound/wiki/)
+
+
+https://barionleg.github.io/waaw/index.html
+
+![image](https://github.com/user-attachments/assets/0ed4a43a-cc74-4e6f-8f69-13072c25fec9)
+
+
+Random Generator
+
+https://barionleg.github.io/waaw/randgen.html
+
+![image](https://github.com/user-attachments/assets/5c03ba0b-de65-4580-b3d9-8f222140b771)
+
+docs
+
+https://barionleg.github.io/waaw/docs/index.html
+
 
 [# WebAudio Csound
 
