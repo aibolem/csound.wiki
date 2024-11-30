@@ -3,6 +3,11 @@ https://github.com/aibolem/csound/wiki/AthenaCL
 
 https://github.com/barionleg/athenacl/
 
+https://github.com/barionleg/athena_cl/releases/tag/2.0
+
+![image](https://github.com/user-attachments/assets/acf20148-549b-48db-972f-d1871faad111)
+
+
 https://ibanknatoprad.github.io/flexatone-comments/athenaclManual-1-50_ёჼ.pdf
 
 
