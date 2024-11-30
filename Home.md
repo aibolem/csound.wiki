@@ -4,7 +4,7 @@
 
 https://barionleg.github.io/waaw/index.html
 
-![image](https://github.com/user-attachments/assets/0ed4a43a-cc74-4e6f-8f69-13072c25fec9)
+![csound](https://github.com/user-attachments/assets/489508ea-81d7-44da-903e-3d29f4d75198)
 
 
 Random Generator
