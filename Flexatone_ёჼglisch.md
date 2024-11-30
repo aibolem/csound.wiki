@@ -1,3 +1,6 @@
+https://github.com/aibolem/csound/wiki/Flexatone_ёჼglisch
+
+
 https://github.com/ibanknatoPrad/flexatone-comments/wiki/
 
 https://ibanknatoprad.github.io/flexatone-comments/Flexatone_ёჼ.pdf
