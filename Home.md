@@ -1,6 +1,9 @@
 [Welcome to the csound wiki!
 ](https://github.com/aibolem/csound/wiki/)
 
+athena CL manual
+
+https://github.com/barionleg/athenacl/blob/master/wiki/athenaclManual-1-150.pdf
 
 https://barionleg.github.io/waaw/index.html
 
