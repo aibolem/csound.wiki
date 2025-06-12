@@ -15,12 +15,15 @@ https://www.nordgen.org/our-work/svalbard-global-seed-vault/
 
 när jag var lite dom sagt: 
 
+```
 din yogurt frö Maconic är,
 i några månad vi babis har!
 
 zilina; zilina; hopp zi li
 NORR CeliNÅRR: AI A.S.ETTი
 мАгаЛим, И Исети ДÅb бäЛи ...
+
+```
 
 ... mehr minns jag ej, Åtminstone innan mött med gamle vänninor, vilka blev utte och försöker att cycklas, men tyvärr utan B.I.Å.ჼyckel (mitt), de går ej nånstans, nür till [händelssehorisont](https://sv.wikipedia.org/wiki/Händelsehorisont)
 
