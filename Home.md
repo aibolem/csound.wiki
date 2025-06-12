@@ -5,6 +5,9 @@ athena CL manual
 
 https://github.com/barionleg/athenacl/blob/master/wiki/athenaclManual-1-150.pdf
 
+![image](https://github.com/user-attachments/assets/534e1690-2f76-4695-aed9-06ca8fedad08)
+
+
 https://barionleg.github.io/waaw/index.html
 
 ![csound](https://github.com/user-attachments/assets/489508ea-81d7-44da-903e-3d29f4d75198)
