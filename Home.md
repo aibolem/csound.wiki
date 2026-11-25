@@ -2,6 +2,9 @@
 
 [SinusWave.cs](https://github.com/composarc/Unity3D-Coding-Examples/blob/master/coding_examples__unity_project/Assets/P3__Procedural_Audio/Scripts/SinusWave.cs)
 
+<img width="920" height="540" alt="image" src="https://github.com/user-attachments/assets/574119c8-f507-43dd-9ca4-51f774dd9a8a" />
+
+
 athena CL manual
 
 https://github.com/barionleg/athenacl/blob/master/wiki/athenaclManual-1-150.pdf
