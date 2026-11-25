@@ -1,5 +1,6 @@
-[Welcome to the csound wiki!
-](https://github.com/aibolem/csound/wiki/)
+[Welcome to the csound wiki!](https://github.com/aibolem/csound/wiki/)
+
+[SinusWave.cs](https://github.com/composarc/Unity3D-Coding-Examples/blob/master/coding_examples__unity_project/Assets/P3__Procedural_Audio/Scripts/SinusWave.cs)
 
 athena CL manual
 
