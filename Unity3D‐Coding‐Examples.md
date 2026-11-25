@@ -2,6 +2,8 @@
 
 [SinusWave.cs](https://github.com/composarc/Unity3D-Coding-Examples/blob/master/coding_examples__unity_project/Assets/P3__Procedural_Audio/Scripts/SinusWave.cs)
 
+<img width="1920" height="1040" alt="image" src="https://github.com/user-attachments/assets/574119c8-f507-43dd-9ca4-51f774dd9a8a" />
+
 
 # Unity3D-Coding-Examples
 This repository includes sample projects made with Unity, with the purpose of creating a collection of reusable, manageable pieces of code that can be used as toolsets on larger-scale applications.  
